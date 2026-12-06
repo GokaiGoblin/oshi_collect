@@ -5,7 +5,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 4,hBP01,七詩ムメイ,Nanashi Mumei,hBP01-002,OUR,1,0,0,19800,White,Nanashi Mumei
 5,hBP01,アキ・ローゼンタール,Aki Rosenthal,hBP01-003,OSR,1,0,0,180,Green,Aki Rosenthal
 6,hBP01,アキ・ローゼンタール,Aki Rosenthal,hBP01-003,OUR,1,0,0,5980,Green,Aki Rosenthal
-7,hBP01,兎田ぺこら,Usada Pekora,hBP01-004,OSR,1,0,0,500,Green,Usada Pekora
+7,hBP01,兎田ぺこら,Usada Pekora,hBP01-004,OSR,1,0,0,420,Green,Usada Pekora
 8,hBP01,兎田ぺこら,Usada Pekora,hBP01-004,OUR,1,0,0,24800,Green,Usada Pekora
 9,hBP01,鷹嶺ルイ,Takane Lui,hBP01-005,OSR,1,0,0,220,Red,Takane Lui
 10,hBP01,鷹嶺ルイ,Takane Lui,hBP01-005,OUR,1,0,0,6980,Red,Takane Lui
@@ -74,14 +74,14 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 73,hBP01,鷹嶺ルイ,Takane Lui,hBP01-057,U,0,0,0,80,Red,Takane Lui
 74,hBP01,鷹嶺ルイ,Takane Lui,hBP01-058,C,0,0,0,30,Red,Takane Lui
 75,hBP01,鷹嶺ルイ,Takane Lui,hBP01-059,C,0,0,0,50,Red,Takane Lui
-76,hBP01,鷹嶺ルイ,Takane Lui,hBP01-060,U,0,0,0,180,Red,Takane Lui
+76,hBP01,鷹嶺ルイ,Takane Lui,hBP01-060,U,0,0,0,120,Red,Takane Lui
 77,hBP01,鷹嶺ルイ,Takane Lui,hBP01-061,R,1,0,0,180,Red,Takane Lui
 78,hBP01,小鳥遊キアラ,Takanashi Kiara,hBP01-062,C,0,0,0,120,Red,Takanashi Kiara
 79,hBP01,小鳥遊キアラ,Takanashi Kiara,hBP01-063,U,0,0,0,80,Red,Takanashi Kiara
 80,hBP01,小鳥遊キアラ,Takanashi Kiara,hBP01-064,C,0,0,0,30,Red,Takanashi Kiara
 81,hBP01,小鳥遊キアラ,Takanashi Kiara,hBP01-065,U,0,0,0,120,Red,Takanashi Kiara
 82,hBP01,小鳥遊キアラ,Takanashi Kiara,hBP01-066,R,1,0,0,120,Red,Takanashi Kiara
-83,hBP01,小鳥遊キアラ,Takanashi Kiara,hBP01-067,RR,1,0,0,180,Red,Takanashi Kiara
+83,hBP01,小鳥遊キアラ,Takanashi Kiara,hBP01-067,RR,1,0,0,120,Red,Takanashi Kiara
 84,hBP01,小鳥遊キアラ,Takanashi Kiara,hBP01-067,UR,1,0,0,680,Red,Takanashi Kiara
 85,hBP01,尾丸ポルカ,Omaru Polka,hBP01-068,C,0,0,0,120,Red,Omaru Polka
 86,hBP01,尾丸ポルカ,Omaru Polka,hBP01-069,C,0,0,0,80,Red,Omaru Polka
@@ -122,11 +122,11 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 121,hBP01,ワトソン・アメリア,Amelia Watson,hBP01-101,C,0,0,0,80,White,Amelia Watson
 122,hBP01,アイドルマイク,Idol Microphone,hBP01-102,U,0,0,0,120,Support,
 123,hBP01,ゲーミングパソコン,Gaming PC,hBP01-103,U,0,0,0,180,Support,
-124,hBP01,ふつうのパソコン,Normal PC,hBP01-104,C,0,0,0,500,Support,Tokino Sora
+124,hBP01,ふつうのパソコン,Normal PC,hBP01-104,C,0,0,0,420,Support,Tokino Sora
 125,hBP01,ペンライト,Penlight,hBP01-105,U,0,0,0,80,Support,
 126,hBP01,あとは任せた！,I leave the rest to you!,hBP01-106,U,0,0,0,80,Support,
 127,hBP01,アンコール,Encore,hBP01-107,C,0,0,0,80,Support,
-128,hBP01,じゃあ敵だね,"So, That Make You My Enemy",hBP01-108,U,0,0,0,500,Support,"Kazama Iroha, Tokino Sora"
+128,hBP01,じゃあ敵だね,"So, That Make You My Enemy",hBP01-108,U,0,0,0,420,Support,"Kazama Iroha, Tokino Sora"
 129,hBP01,月と兎の物語,Tale of the Moon and the Rabbit,hBP01-109,U,0,0,0,80,Support,"Usada Pekora, Moona Hoshinova"
 130,hBP01,鈍器でぶっ叩くわよ！,I'll smack you with a blunt weapon!,hBP01-110,U,0,0,0,50,Support,Nanashi Mumei
 131,hBP01,ホロライブインドネシア3期生,hololive Indonesia Gen 3,hBP01-111,U,0,0,0,80,Support,"Vestia Zeta, Kaela Kovalskia, Kobo Kanaeru"
@@ -160,10 +160,10 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 156,hBP02,沙花叉クロヱ,Sakamata Chloe,hBP02-004,OUR,1,0,0,19800,Blue,Sakamata Chloe
 157,hBP02,沙花叉クロヱ,Sakamata Chloe,hBP02-004,SEC,1,1,0,108000,Blue,Sakamata Chloe
 158,hBP02,紫咲シオン,Murasaki Shion,hBP02-005,OSR,1,0,0,280,Purple,Murasaki Shion
-159,hBP02,紫咲シオン,Murasaki Shion,hBP02-005,OUR,1,0,0,19800,Purple,Murasaki Shion
+159,hBP02,紫咲シオン,Murasaki Shion,hBP02-005,OUR,1,0,0,17800,Purple,Murasaki Shion
 160,hBP02,クレイジー・オリー,Kureiji Ollie,hBP02-006,OSR,1,0,0,320,Purple,Kureiji Ollie
 161,hBP02,クレイジー・オリー,Kureiji Ollie,hBP02-006,OUR,1,0,0,7980,Purple,Kureiji Ollie
-162,hBP02,森カリオペ,Mori Calliope,hBP02-007,OSR,1,0,0,500,Purple,Mori Calliope
+162,hBP02,森カリオペ,Mori Calliope,hBP02-007,OSR,1,0,0,420,Purple,Mori Calliope
 163,hBP02,森カリオペ,Mori Calliope,hBP02-007,OUR,1,0,0,14800,Purple,Mori Calliope
 164,hBP02,白上フブキ,Shirakami Fubuki,hBP02-008,C,0,0,0,120,White,Shirakami Fubuki
 165,hBP02,白上フブキ,Shirakami Fubuki,hBP02-009,U,0,0,0,50,White,Shirakami Fubuki
@@ -173,7 +173,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 169,hBP02,白上フブキ,Shirakami Fubuki,hBP02-011,S,1,0,0,320,White,Shirakami Fubuki
 170,hBP02,白上フブキ,Shirakami Fubuki,hBP02-012,R,1,0,0,120,White,Shirakami Fubuki
 171,hBP02,白上フブキ,Shirakami Fubuki,hBP02-012,SR,1,0,0,320,White,Shirakami Fubuki
-172,hBP02,白上フブキ,Shirakami Fubuki,hBP02-013,RR,1,0,0,420,White,Shirakami Fubuki
+172,hBP02,白上フブキ,Shirakami Fubuki,hBP02-013,RR,1,0,0,320,White,Shirakami Fubuki
 173,hBP02,白上フブキ,Shirakami Fubuki,hBP02-013,SR,1,0,0,680,White,Shirakami Fubuki
 174,hBP02,白上フブキ,Shirakami Fubuki,hBP02-013,UR,1,0,0,5980,White,Shirakami Fubuki
 175,hBP02,白銀ノエル,Shirogane Noel,hBP02-014,C,0,0,0,80,White,Shirogane Noel
@@ -201,7 +201,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 197,hBP02,大神ミオ,Ookami Mio,hBP02-025,S,1,0,0,180,Green,Ookami Mio
 198,hBP02,大神ミオ,Ookami Mio,hBP02-026,U,0,0,0,180,Green,Ookami Mio
 199,hBP02,大神ミオ,Ookami Mio,hBP02-026,S,1,0,0,320,Green,Ookami Mio
-200,hBP02,大神ミオ,Ookami Mio,hBP02-027,RR,1,0,0,220,Green,Ookami Mio
+200,hBP02,大神ミオ,Ookami Mio,hBP02-027,RR,1,0,0,180,Green,Ookami Mio
 201,hBP02,大神ミオ,Ookami Mio,hBP02-027,SR,1,0,0,500,Green,Ookami Mio
 202,hBP02,大神ミオ,Ookami Mio,hBP02-027,UR,1,0,0,3480,Green,Ookami Mio
 203,hBP02,宝鐘マリン,Houshou Marine,hBP02-028,C,0,0,0,50,Red,Houshou Marine
@@ -227,7 +227,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 223,hBP02,沙花叉クロヱ,Sakamata Chloe,hBP02-038,S,1,0,0,1980,Blue,Sakamata Chloe
 224,hBP02,沙花叉クロヱ,Sakamata Chloe,hBP02-039,R,1,0,0,80,Blue,Sakamata Chloe
 225,hBP02,沙花叉クロヱ,Sakamata Chloe,hBP02-039,SR,1,0,0,420,Blue,Sakamata Chloe
-226,hBP02,沙花叉クロヱ,Sakamata Chloe,hBP02-040,RR,1,0,0,220,Blue,Sakamata Chloe
+226,hBP02,沙花叉クロヱ,Sakamata Chloe,hBP02-040,RR,1,0,0,320,Blue,Sakamata Chloe
 227,hBP02,沙花叉クロヱ,Sakamata Chloe,hBP02-040,SR,1,0,0,980,Blue,Sakamata Chloe
 228,hBP02,沙花叉クロヱ,Sakamata Chloe,hBP02-040,UR,1,0,0,17800,Blue,Sakamata Chloe
 229,hBP02,猫又おかゆ,Nekomata Okayu,hBP02-041,RR,1,0,0,220,Blue,Nekomata Okayu
@@ -364,7 +364,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 357,hBP02,癒月ちょこ,Yuzuki Choco,hSD04-009,SR,1,0,1,320,Purple,Yuzuki Choco
 358,hBP03,姫森ルーナ,Himemori Luna,hBP03-001,OSR,1,0,0,320,White,Himemori Luna
 359,hBP03,姫森ルーナ,Himemori Luna,hBP03-001,OUR,1,0,0,12800,White,Himemori Luna
-360,hBP03,獅白ぼたん,Shishiro Botan,hBP03-002,OSR,1,0,0,180,Green,Shishiro Botan
+360,hBP03,獅白ぼたん,Shishiro Botan,hBP03-002,OSR,1,0,0,420,Green,Shishiro Botan
 361,hBP03,獅白ぼたん,Shishiro Botan,hBP03-002,OUR,1,0,0,7980,Green,Shishiro Botan
 362,hBP03,獅白ぼたん,Shishiro Botan,hBP03-002,SEC,1,1,0,49800,Green,Shishiro Botan
 363,hBP03,さくらみこ,Sakura Miko,hBP03-003,OSR,1,0,0,980,Red,Sakura Miko
@@ -380,7 +380,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 373,hBP03,角巻わため,Tsunomaki Watame,hBP03-007,OSR,1,0,0,320,Yellow,Tsunomaki Watame
 374,hBP03,角巻わため,Tsunomaki Watame,hBP03-007,OUR,1,0,0,7980,Yellow,Tsunomaki Watame
 375,hBP03,角巻わため,Tsunomaki Watame,hBP03-007,SEC,1,1,0,49800,Yellow,Tsunomaki Watame
-376,hBP03,アユンダ・リス,Ayunda Risu,hBP03-008,OSR,1,0,0,180,Yellow,Ayunda Risu
+376,hBP03,アユンダ・リス,Ayunda Risu,hBP03-008,OSR,1,0,0,280,Yellow,Ayunda Risu
 377,hBP03,アユンダ・リス,Ayunda Risu,hBP03-008,OUR,1,0,0,6980,Yellow,Ayunda Risu
 378,hBP03,姫森ルーナ,Himemori Luna,hBP03-009,C,0,0,0,80,White,Himemori Luna
 379,hBP03,姫森ルーナ,Himemori Luna,hBP03-010,U,0,0,0,30,White,Himemori Luna
@@ -543,7 +543,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 536,hBP03,凸待ち,Totsumachi,hBP03-088,S,1,0,0,1780,Support,"Tokoyami Towa, La+ Darknesss"
 537,hBP03,ファンミーティング,Fan Meeting,hBP03-089,U,0,0,0,30,Support,
 538,hBP03,ファンミーティング,Fan Meeting,hBP03-089,S,1,0,0,180,Support,
-539,hBP03,ホロライブ言えるかな？,Can You Do the hololive?,hBP03-090,U,0,0,0,180,Support,Tsunomaki Watame
+539,hBP03,ホロライブ言えるかな？,Can You Do the hololive?,hBP03-090,U,0,0,0,120,Support,Tsunomaki Watame
 540,hBP03,ホロライブ言えるかな？,Can You Do the hololive?,hBP03-090,S,1,0,0,680,Support,Tsunomaki Watame
 541,hBP03,ホロライブインドネシア1期生,hololive Indonesia Gen 1,hBP03-091,U,0,0,0,30,Support,"Ayunda Risu, Moona Hoshinova, Airani Iofifteen"
 542,hBP03,ホロライブインドネシア1期生,hololive Indonesia Gen 1,hBP03-091,S,1,0,0,220,Support,"Ayunda Risu, Moona Hoshinova, Airani Iofifteen"
@@ -613,7 +613,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 600,hBP04,ラプラス・ダークネス,La+ Darknesss,hBP04-005,OSR,1,0,0,580,Purple,La+ Darknesss
 601,hBP04,ラプラス・ダークネス,La+ Darknesss,hBP04-005,OUR,1,0,0,7980,Purple,La+ Darknesss
 602,hBP04,ラプラス・ダークネス,La+ Darknesss,hBP04-005,SEC,1,1,0,59800,Purple,La+ Darknesss
-603,hBP04,大空スバル,Oozora Subaru,hBP04-006,OSR,1,0,0,580,Yellow,Oozora Subaru
+603,hBP04,大空スバル,Oozora Subaru,hBP04-006,OSR,1,0,0,500,Yellow,Oozora Subaru
 604,hBP04,大空スバル,Oozora Subaru,hBP04-006,OUR,1,0,0,9980,Yellow,Oozora Subaru
 605,hBP04,大空スバル,Oozora Subaru,hBP04-006,SEC,1,1,0,69800,Yellow,Oozora Subaru
 606,hBP04,アーニャ・メルフィッサ,Anya Melfissa,hBP04-007,OSR,1,0,0,180,Yellow,Anya Melfissa
@@ -650,13 +650,13 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 637,hBP04,儒烏風亭らでん,Juufuutei Raden,hBP04-023,S,1,0,0,320,Green,Juufuutei Raden
 638,hBP04,儒烏風亭らでん,Juufuutei Raden,hBP04-024,R,1,0,0,120,Green,Juufuutei Raden
 639,hBP04,儒烏風亭らでん,Juufuutei Raden,hBP04-024,SR,1,0,0,580,Green,Juufuutei Raden
-640,hBP04,儒烏風亭らでん,Juufuutei Raden,hBP04-025,RR,1,0,0,320,Green,Juufuutei Raden
+640,hBP04,儒烏風亭らでん,Juufuutei Raden,hBP04-025,RR,1,0,0,420,Green,Juufuutei Raden
 641,hBP04,儒烏風亭らでん,Juufuutei Raden,hBP04-025,SR,1,0,0,680,Green,Juufuutei Raden
 642,hBP04,儒烏風亭らでん,Juufuutei Raden,hBP04-025,UR,1,0,0,7980,Green,Juufuutei Raden
 643,hBP04,大神ミオ,Ookami Mio,hBP04-026,R,1,0,0,80,Green,Ookami Mio
 644,hBP04,大神ミオ,Ookami Mio,hBP04-026,SR,1,0,0,500,Green,Ookami Mio
 645,hBP04,パヴォリア・レイネ,Pavolia Reine,hBP04-027,R,1,0,0,80,Green,Pavolia Reine
-646,hBP04,パヴォリア・レイネ,Pavolia Reine,hBP04-027,SR,1,0,0,220,Green,Pavolia Reine
+646,hBP04,パヴォリア・レイネ,Pavolia Reine,hBP04-027,SR,1,0,0,320,Green,Pavolia Reine
 647,hBP04,セシリア・イマーグリーン,Cecilia Immergreen,hBP04-028,C,0,0,0,30,Green,Cecilia Immergreen
 648,hBP04,セシリア・イマーグリーン,Cecilia Immergreen,hBP04-029,C,0,0,0,30,Green,Cecilia Immergreen
 649,hBP04,セシリア・イマーグリーン,Cecilia Immergreen,hBP04-029,S,1,0,0,180,Green,Cecilia Immergreen
@@ -681,9 +681,9 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 668,hBP04,カエラ・コヴァルスキア,Kaela Kovalskia,hBP04-039,C,0,0,0,30,Red,Kaela Kovalskia
 669,hBP04,カエラ・コヴァルスキア,Kaela Kovalskia,hBP04-040,C,0,0,0,30,Red,Kaela Kovalskia
 670,hBP04,カエラ・コヴァルスキア,Kaela Kovalskia,hBP04-040,S,1,0,0,180,Red,Kaela Kovalskia
-671,hBP04,カエラ・コヴァルスキア,Kaela Kovalskia,hBP04-041,U,0,0,0,120,Red,Kaela Kovalskia
+671,hBP04,カエラ・コヴァルスキア,Kaela Kovalskia,hBP04-041,U,0,0,0,180,Red,Kaela Kovalskia
 672,hBP04,カエラ・コヴァルスキア,Kaela Kovalskia,hBP04-041,S,1,0,0,980,Red,Kaela Kovalskia
-673,hBP04,カエラ・コヴァルスキア,Kaela Kovalskia,hBP04-042,RR,1,0,0,220,Red,Kaela Kovalskia
+673,hBP04,カエラ・コヴァルスキア,Kaela Kovalskia,hBP04-042,RR,1,0,0,320,Red,Kaela Kovalskia
 674,hBP04,カエラ・コヴァルスキア,Kaela Kovalskia,hBP04-042,SR,1,0,0,320,Red,Kaela Kovalskia
 675,hBP04,カエラ・コヴァルスキア,Kaela Kovalskia,hBP04-042,UR,1,0,0,2980,Red,Kaela Kovalskia
 676,hBP04,雪花ラミィ,Yukihana Lamy,hBP04-043,C,0,0,0,80,Blue,Yukihana Lamy
@@ -718,8 +718,8 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 705,hBP04,ラプラス・ダークネス,La+ Darknesss,hBP04-057,S,1,0,0,680,Purple,La+ Darknesss
 706,hBP04,ラプラス・ダークネス,La+ Darknesss,hBP04-058,R,1,0,0,50,Purple,La+ Darknesss
 707,hBP04,ラプラス・ダークネス,La+ Darknesss,hBP04-058,SR,1,0,0,420,Purple,La+ Darknesss
-708,hBP04,ラプラス・ダークネス,La+ Darknesss,hBP04-059,RR,1,0,0,220,Purple,La+ Darknesss
-709,hBP04,ラプラス・ダークネス,La+ Darknesss,hBP04-059,SR,1,0,0,580,Purple,La+ Darknesss
+708,hBP04,ラプラス・ダークネス,La+ Darknesss,hBP04-059,RR,1,0,0,320,Purple,La+ Darknesss
+709,hBP04,ラプラス・ダークネス,La+ Darknesss,hBP04-059,SR,1,0,0,500,Purple,La+ Darknesss
 710,hBP04,ラプラス・ダークネス,La+ Darknesss,hBP04-059,UR,1,0,0,2980,Purple,La+ Darknesss
 711,hBP04,紫咲シオン,Murasaki Shion,hBP04-060,R,1,0,0,50,Purple,Murasaki Shion
 712,hBP04,紫咲シオン,Murasaki Shion,hBP04-060,SR,1,0,0,420,Purple,Murasaki Shion
@@ -820,7 +820,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1503,hBP04,赤エール,Red Cheer,hY03-004,SY,1,0,0,1480,Red,Takane Lui
 1504,hBP04,青エール,Blue Cheer,hY04-005,SY,1,0,0,2980,Blue,Yukihana Lamy
 1505,hBP04,紫エール,Purple Cheer,hY05-004,SY,1,0,0,2480,Purple,La+ Darknesss
-1506,hBP04,黄エール,Yellow Cheer,hY06-004,SY,1,0,0,1980,Yellow,Oozora Subaru
+1506,hBP04,黄エール,Yellow Cheer,hY06-004,SY,1,0,0,2480,Yellow,Oozora Subaru
 807,hBP04,マネちゃん,Mane-chan,hSD01-017,C,0,0,1,120,Support,Hoshimachi Suisei
 808,hBP04,マネちゃん,Mane-chan,hSD01-017,S,1,0,1,1980,Support,Hoshimachi Suisei
 805,hBP04,みっころね24,Mikkorone 24,hBP02-084,U,0,0,1,180,Support,"Sakura Miko, Inugami Korone"
@@ -906,7 +906,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 887,hBP05,さくらみこ,Sakura Miko,hBP05-035,SR,1,0,0,420,Red,Sakura Miko
 888,hBP05,星街すいせい,Hoshimachi Suisei,hBP05-036,C,0,0,0,30,Red,Hoshimachi Suisei
 889,hBP05,星街すいせい,Hoshimachi Suisei,hBP05-036,S,1,0,0,220,Red,Hoshimachi Suisei
-890,hBP05,星街すいせい,Hoshimachi Suisei,hBP05-037,RR,1,0,0,220,Red,Hoshimachi Suisei
+890,hBP05,星街すいせい,Hoshimachi Suisei,hBP05-037,RR,1,0,0,180,Red,Hoshimachi Suisei
 891,hBP05,星街すいせい,Hoshimachi Suisei,hBP05-037,SR,1,0,0,580,Red,Hoshimachi Suisei
 892,hBP05,星街すいせい,Hoshimachi Suisei,hBP05-037,UR,1,0,0,3980,Red,Hoshimachi Suisei
 893,hBP05,モココ・アビスガード,Mococo Abyssgard,hBP05-038,R,1,0,0,80,Red,Mococo Abyssgard
@@ -977,7 +977,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 958,hBP05,白上フブキ,Shirakami Fubuki,hBP05-068,C,0,0,0,30,Yellow,Shirakami Fubuki
 959,hBP05,白上フブキ,Shirakami Fubuki,hBP05-068,S,1,0,0,220,Yellow,Shirakami Fubuki
 960,hBP05,白上フブキ,Shirakami Fubuki,hBP05-069,U,0,0,0,80,Yellow,Shirakami Fubuki
-961,hBP05,白上フブキ,Shirakami Fubuki,hBP05-069,S,1,0,0,280,Yellow,Shirakami Fubuki
+961,hBP05,白上フブキ,Shirakami Fubuki,hBP05-069,S,1,0,0,320,Yellow,Shirakami Fubuki
 962,hBP05,白上フブキ,Shirakami Fubuki,hBP05-070,RR,1,0,0,280,Yellow,Shirakami Fubuki
 963,hBP05,白上フブキ,Shirakami Fubuki,hBP05-070,SR,1,0,0,780,Yellow,Shirakami Fubuki
 964,hBP05,白上フブキ,Shirakami Fubuki,hBP05-070,UR,1,0,0,3980,Yellow,Shirakami Fubuki
@@ -986,7 +986,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 967,hBP05,角巻わため,Tsunomaki Watame,hBP05-072,R,1,0,0,80,Yellow,Tsunomaki Watame
 968,hBP05,角巻わため,Tsunomaki Watame,hBP05-072,SR,1,0,0,320,Yellow,Tsunomaki Watame
 969,hBP05,アユンダ・リス,Ayunda Risu,hBP05-073,R,1,0,0,50,Yellow,Ayunda Risu
-970,hBP05,アユンダ・リス,Ayunda Risu,hBP05-073,SR,1,0,0,320,Yellow,Ayunda Risu
+970,hBP05,アユンダ・リス,Ayunda Risu,hBP05-073,SR,1,0,0,420,Yellow,Ayunda Risu
 971,hBP05,フレンドリーパソコン,Friendly PC,hBP05-074,C,0,0,0,180,Support,"Inugami Korone, Nekomata Okayu"
 972,hBP05,フレンドリーパソコン,Friendly PC,hBP05-074,S,1,0,0,3480,Support,"Inugami Korone, Nekomata Okayu"
 973,hBP05,牛丼,Gyudon,hBP05-075,C,0,0,0,30,Support,Shirogane Noel
@@ -1165,7 +1165,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1138,hBP06,森カリオペ,Mori Calliope,hBP06-058,S,1,0,0,220,Blue,Mori Calliope
 1139,hBP06,森カリオペ,Mori Calliope,hBP06-059,R,1,0,0,120,Blue,Mori Calliope
 1140,hBP06,森カリオペ,Mori Calliope,hBP06-059,SR,1,0,0,680,Blue,Mori Calliope
-1141,hBP06,森カリオペ,Mori Calliope,hBP06-060,RR,1,0,0,220,Blue,Mori Calliope
+1141,hBP06,森カリオペ,Mori Calliope,hBP06-060,RR,1,0,0,180,Blue,Mori Calliope
 1142,hBP06,森カリオペ,Mori Calliope,hBP06-060,SR,1,0,0,420,Blue,Mori Calliope
 1143,hBP06,森カリオペ,Mori Calliope,hBP06-060,UR,1,0,0,2980,Blue,Mori Calliope
 1144,hBP06,ロボ子さん,Roboco-san,hBP06-061,C,0,0,0,30,Purple,Roboco-san
@@ -1186,7 +1186,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1159,hBP06,戌神ころね,Inugami Korone,hBP06-068,S,1,0,0,320,Purple,Inugami Korone
 1160,hBP06,戌神ころね,Inugami Korone,hBP06-069,R,1,0,0,120,Purple,Inugami Korone
 1161,hBP06,戌神ころね,Inugami Korone,hBP06-069,SR,1,0,0,420,Purple,Inugami Korone
-1162,hBP06,戌神ころね,Inugami Korone,hBP06-070,RR,1,0,0,180,Purple,Inugami Korone
+1162,hBP06,戌神ころね,Inugami Korone,hBP06-070,RR,1,0,0,120,Purple,Inugami Korone
 1163,hBP06,戌神ころね,Inugami Korone,hBP06-070,SR,1,0,0,320,Purple,Inugami Korone
 1164,hBP06,戌神ころね,Inugami Korone,hBP06-070,UR,1,0,0,4980,Purple,Inugami Korone
 1165,hBP06,ラプラス・ダークネス,La+ Darknesss,hBP06-071,R,1,0,0,80,Purple,La+ Darknesss
@@ -1200,7 +1200,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1173,hBP06,夏色まつり,Natsuiro Matsuri,hBP06-075,S,1,0,0,120,Yellow,Natsuiro Matsuri
 1174,hBP06,夏色まつり,Natsuiro Matsuri,hBP06-076,R,1,0,0,50,Yellow,Natsuiro Matsuri
 1175,hBP06,夏色まつり,Natsuiro Matsuri,hBP06-076,SR,1,0,0,320,Yellow,Natsuiro Matsuri
-1176,hBP06,夏色まつり,Natsuiro Matsuri,hBP06-077,RR,1,0,0,220,Yellow,Natsuiro Matsuri
+1176,hBP06,夏色まつり,Natsuiro Matsuri,hBP06-077,RR,1,0,0,180,Yellow,Natsuiro Matsuri
 1177,hBP06,夏色まつり,Natsuiro Matsuri,hBP06-077,SR,1,0,0,500,Yellow,Natsuiro Matsuri
 1178,hBP06,夏色まつり,Natsuiro Matsuri,hBP06-077,UR,1,0,0,3980,Yellow,Natsuiro Matsuri
 1179,hBP06,大空スバル,Oozora Subaru,hBP06-078,C,0,0,0,30,Yellow,Oozora Subaru
@@ -1325,9 +1325,9 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1288,hBP07,ベスティア・ゼータ,Vestia Zeta,hBP07-018,C,0,0,0,30,White,Vestia Zeta
 1289,hBP07,ベスティア・ゼータ,Vestia Zeta,hBP07-018,S,1,0,0,180,White,Vestia Zeta
 1290,hBP07,ベスティア・ゼータ,Vestia Zeta,hBP07-019,R,1,0,0,50,White,Vestia Zeta
-1291,hBP07,ベスティア・ゼータ,Vestia Zeta,hBP07-019,SR,1,0,0,420,White,Vestia Zeta
+1291,hBP07,ベスティア・ゼータ,Vestia Zeta,hBP07-019,SR,1,0,0,500,White,Vestia Zeta
 1292,hBP07,ベスティア・ゼータ,Vestia Zeta,hBP07-020,U,0,0,0,50,White,Vestia Zeta
-1293,hBP07,ベスティア・ゼータ,Vestia Zeta,hBP07-020,S,1,0,0,280,White,Vestia Zeta
+1293,hBP07,ベスティア・ゼータ,Vestia Zeta,hBP07-020,S,1,0,0,220,White,Vestia Zeta
 1294,hBP07,ベスティア・ゼータ,Vestia Zeta,hBP07-021,RR,1,0,0,180,White,Vestia Zeta
 1295,hBP07,ベスティア・ゼータ,Vestia Zeta,hBP07-021,SR,1,0,0,320,White,Vestia Zeta
 1296,hBP07,ベスティア・ゼータ,Vestia Zeta,hBP07-021,UR,1,0,0,1980,White,Vestia Zeta
@@ -1382,7 +1382,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1345,hBP07,エリザベス・ローズ・ブラッドフレイム,Elizabeth Rose Bloodflame,hBP07-046,C,0,0,0,50,Red,Elizabeth Rose Bloodflame
 1346,hBP07,エリザベス・ローズ・ブラッドフレイム,Elizabeth Rose Bloodflame,hBP07-047,U,0,0,0,50,Red,Elizabeth Rose Bloodflame
 1347,hBP07,エリザベス・ローズ・ブラッドフレイム,Elizabeth Rose Bloodflame,hBP07-047,S,1,0,0,220,Red,Elizabeth Rose Bloodflame
-1348,hBP07,エリザベス・ローズ・ブラッドフレイム,Elizabeth Rose Bloodflame,hBP07-048,R,1,0,0,220,Red,Elizabeth Rose Bloodflame
+1348,hBP07,エリザベス・ローズ・ブラッドフレイム,Elizabeth Rose Bloodflame,hBP07-048,R,1,0,0,120,Red,Elizabeth Rose Bloodflame
 1349,hBP07,エリザベス・ローズ・ブラッドフレイム,Elizabeth Rose Bloodflame,hBP07-048,SR,1,0,0,780,Red,Elizabeth Rose Bloodflame
 1350,hBP07,エリザベス・ローズ・ブラッドフレイム,Elizabeth Rose Bloodflame,hBP07-049,RR,1,0,0,180,Red,Elizabeth Rose Bloodflame
 1351,hBP07,エリザベス・ローズ・ブラッドフレイム,Elizabeth Rose Bloodflame,hBP07-049,SR,1,0,0,320,Red,Elizabeth Rose Bloodflame
@@ -1417,7 +1417,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1380,hBP07,AZKi,AZKi,hBP07-064,U,0,0,0,50,Purple,AZKi
 1381,hBP07,AZKi,AZKi,hBP07-064,S,1,0,0,980,Purple,AZKi
 1382,hBP07,AZKi,AZKi,hBP07-065,C,0,0,0,50,Purple,AZKi
-1383,hBP07,AZKi,AZKi,hBP07-065,S,1,0,0,580,Purple,AZKi
+1383,hBP07,AZKi,AZKi,hBP07-065,S,1,0,0,680,Purple,AZKi
 1384,hBP07,AZKi,AZKi,hBP07-066,C,0,0,0,80,Purple,AZKi
 1385,hBP07,AZKi,AZKi,hBP07-066,S,1,0,0,220,Purple,AZKi
 1386,hBP07,AZKi,AZKi,hBP07-067,R,1,0,0,220,Purple,AZKi
@@ -1461,17 +1461,17 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1424,hBP07,不知火フレア,Shiranui Flare,hBP07-085,R,1,0,0,80,Yellow,Shiranui Flare
 1425,hBP07,不知火フレア,Shiranui Flare,hBP07-085,SR,1,0,0,420,Yellow,Shiranui Flare
 1426,hBP07,ジジ・ムリン,Gigi Murin,hBP07-086,R,1,0,0,50,Yellow,Gigi Murin
-1427,hBP07,ジジ・ムリン,Gigi Murin,hBP07-086,SR,1,0,0,500,Yellow,Gigi Murin
+1427,hBP07,ジジ・ムリン,Gigi Murin,hBP07-086,SR,1,0,0,680,Yellow,Gigi Murin
 1428,hBP07,虎金妃笑虎,Koganei Niko,hBP07-087,C,0,0,0,30,Yellow,Koganei Niko
 1429,hBP07,虎金妃笑虎,Koganei Niko,hBP07-088,U,0,0,0,50,Yellow,Koganei Niko
 1430,hBP07,虎金妃笑虎,Koganei Niko,hBP07-088,S,1,0,0,180,Yellow,Koganei Niko
 1431,hBP07,虎金妃笑虎,Koganei Niko,hBP07-089,R,1,0,0,80,Yellow,Koganei Niko
-1432,hBP07,虎金妃笑虎,Koganei Niko,hBP07-089,SR,1,0,0,680,Yellow,Koganei Niko
+1432,hBP07,虎金妃笑虎,Koganei Niko,hBP07-089,SR,1,0,0,780,Yellow,Koganei Niko
 1433,hBP07,虎金妃笑虎,Koganei Niko,hBP07-090,RR,1,0,0,120,Yellow,Koganei Niko
 1434,hBP07,虎金妃笑虎,Koganei Niko,hBP07-090,SR,1,0,0,320,Yellow,Koganei Niko
 1435,hBP07,虎金妃笑虎,Koganei Niko,hBP07-090,UR,1,0,0,2480,Yellow,Koganei Niko
 1436,hBP07,ライブスタッフ,Live Staff,hBP07-091,C,0,0,0,120,Support,
-1437,hBP07,ライブスタッフ,Live Staff,hBP07-091,S,1,0,0,680,Support,
+1437,hBP07,ライブスタッフ,Live Staff,hBP07-091,S,1,0,0,780,Support,
 1438,hBP07,アーカイブパソコン,Archive PC,hBP07-092,U,0,0,0,120,Support,Shiori Novella
 1439,hBP07,アーカイブパソコン,Archive PC,hBP07-092,S,1,0,0,680,Support,Shiori Novella
 1440,hBP07,うまみー!,Delicious!,hBP07-093,C,0,0,0,30,Support,Vestia Zeta
@@ -1541,7 +1541,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1535,hBP08,フワモコ,FUWAMOCO,hBP08-003,OSR,1,0,0,1280,Red,"Fuwawa Abyssgard, Mococo Abyssgard"
 1536,hBP08,フワモコ,FUWAMOCO,hBP08-003,OUR,1,0,0,24800,Red,"Fuwawa Abyssgard, Mococo Abyssgard"
 1537,hBP08,フワモコ,FUWAMOCO,hBP08-003,SEC,1,1,0,148000,Red,"Fuwawa Abyssgard, Mococo Abyssgard"
-1538,hBP08,水宮枢,Mizumiya Su,hBP08-004,OSR,1,0,0,580,Blue,Mizumiya Su
+1538,hBP08,水宮枢,Mizumiya Su,hBP08-004,OSR,1,0,0,500,Blue,Mizumiya Su
 1539,hBP08,水宮枢,Mizumiya Su,hBP08-004,OUR,1,0,0,19800,Blue,Mizumiya Su
 1540,hBP08,水宮枢,Mizumiya Su,hBP08-004,SEC,1,1,0,108000,Blue,Mizumiya Su
 1541,hBP08,鷹嶺ルイ,Takane Lui,hBP08-005,OSR,1,0,0,280,Purple,Takane Lui
@@ -1645,7 +1645,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1639,hBP08,水宮枢,Mizumiya Su,hBP08-051,SR,1,0,0,780,Blue,Mizumiya Su
 1640,hBP08,水宮枢,Mizumiya Su,hBP08-052,U,0,0,0,50,Blue,Mizumiya Su
 1641,hBP08,水宮枢,Mizumiya Su,hBP08-052,S,1,0,0,280,Blue,Mizumiya Su
-1642,hBP08,水宮枢,Mizumiya Su,hBP08-053,RR,1,0,0,220,Blue,Mizumiya Su
+1642,hBP08,水宮枢,Mizumiya Su,hBP08-053,RR,1,0,0,180,Blue,Mizumiya Su
 1643,hBP08,水宮枢,Mizumiya Su,hBP08-053,SR,1,0,0,580,Blue,Mizumiya Su
 1644,hBP08,水宮枢,Mizumiya Su,hBP08-053,UR,1,0,0,6980,Blue,Mizumiya Su
 1645,hBP08,ムーナ・ホシノヴァ,Moona Hoshinova,hBP08-054,R,1,0,0,420,Blue,Moona Hoshinova
@@ -1745,7 +1745,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1739,hBP08,We are ReGLOSS,We are ReGLOSS,hBP08-101,U,0,0,0,220,Support,"Otonose Kanade, Juufuutei Raden, Ichijou Ririka, Todoroki Hajime, Hiodoshi Ao"
 1740,hBP08,We are ReGLOSS,We are ReGLOSS,hBP08-101,S,1,0,0,1980,Support,"Otonose Kanade, Juufuutei Raden, Ichijou Ririka, Todoroki Hajime, Hiodoshi Ao"
 1741,hBP08,クールなパーカー,Cool hoodie,hBP08-102,C,0,0,0,50,Support,Ayunda Risu
-1742,hBP08,クールなパーカー,Cool hoodie,hBP08-102,S,1,0,0,320,Support,Ayunda Risu
+1742,hBP08,クールなパーカー,Cool hoodie,hBP08-102,S,1,0,0,500,Support,Ayunda Risu
 1743,hBP08,ホロマント,Holomant,hBP08-103,U,0,0,0,50,Support,Usada Pekora
 1744,hBP08,ホロマント,Holomant,hBP08-103,S,1,0,0,180,Support,Usada Pekora
 1745,hBP08,けはい,Aura,hBP08-104,C,0,0,0,50,Support,Mizumiya Su
@@ -1814,7 +1814,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1816,hBP09,大空スバル,Oozora Subaru,hBP09-012,SR,1,0,0,580,White,Oozora Subaru
 1817,hBP09,大空スバル,Oozora Subaru,hBP09-013,U,0,0,0,50,White,Oozora Subaru
 1818,hBP09,大空スバル,Oozora Subaru,hBP09-013,S,1,0,0,320,White,Oozora Subaru
-1819,hBP09,大空スバル,Oozora Subaru,hBP09-014,RR,1,0,0,220,White,Oozora Subaru
+1819,hBP09,大空スバル,Oozora Subaru,hBP09-014,RR,1,0,0,280,White,Oozora Subaru
 1820,hBP09,大空スバル,Oozora Subaru,hBP09-014,SR,1,0,0,780,White,Oozora Subaru
 1821,hBP09,大空スバル,Oozora Subaru,hBP09-014,UR,1,0,0,7980,White,Oozora Subaru
 1822,hBP09,轟はじめ,Todoroki Hajime,hBP09-015,C,0,0,0,30,White,Todoroki Hajime
@@ -1879,7 +1879,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1881,hBP09,カエラ・コヴァルスキア,Kaela Kovalskia,hBP09-044,SR,1,0,0,580,Red,Kaela Kovalskia
 1882,hBP09,カエラ・コヴァルスキア,Kaela Kovalskia,hBP09-044,UR,1,0,0,4980,Red,Kaela Kovalskia
 1883,hBP09,赤井はあと,Akai Haato,hBP09-045,R,1,0,0,50,Red,Akai Haato
-1884,hBP09,赤井はあと,Akai Haato,hBP09-045,SR,1,0,0,220,Red,Akai Haato
+1884,hBP09,赤井はあと,Akai Haato,hBP09-045,SR,1,0,0,420,Red,Akai Haato
 1885,hBP09,百鬼あやめ,Nakiri Ayame,hBP09-046,U,0,0,0,50,Red,Nakiri Ayame
 1886,hBP09,百鬼あやめ,Nakiri Ayame,hBP09-046,S,1,0,0,500,Red,Nakiri Ayame
 1887,hBP09,ハコス・ベールズ,Hakos Baelz,hBP09-047,C,0,0,0,30,Red,Hakos Baelz
@@ -1887,10 +1887,10 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1889,hBP09,ハコス・ベールズ,Hakos Baelz,hBP09-048,U,0,0,0,50,Red,Hakos Baelz
 1890,hBP09,ハコス・ベールズ,Hakos Baelz,hBP09-048,S,1,0,0,500,Red,Hakos Baelz
 1891,hBP09,ハコス・ベールズ,Hakos Baelz,hBP09-049,R,1,0,0,50,Red,Hakos Baelz
-1892,hBP09,ハコス・ベールズ,Hakos Baelz,hBP09-049,SR,1,0,0,220,Red,Hakos Baelz
-1893,hBP09,ハコス・ベールズ,Hakos Baelz,hBP09-050,RR,1,0,0,120,Red,Hakos Baelz
+1892,hBP09,ハコス・ベールズ,Hakos Baelz,hBP09-049,SR,1,0,0,320,Red,Hakos Baelz
+1893,hBP09,ハコス・ベールズ,Hakos Baelz,hBP09-050,RR,1,0,0,180,Red,Hakos Baelz
 1894,hBP09,ハコス・ベールズ,Hakos Baelz,hBP09-050,SR,1,0,0,420,Red,Hakos Baelz
-1895,hBP09,ハコス・ベールズ,Hakos Baelz,hBP09-050,UR,1,0,0,2980,Red,Hakos Baelz
+1895,hBP09,ハコス・ベールズ,Hakos Baelz,hBP09-050,UR,1,0,0,3980,Red,Hakos Baelz
 1896,hBP09,Tokoyami Towa,Tokoyami Towa,hBP09-051,C,0,0,0,30,Blue,Tokoyami Towa
 1897,hBP09,Tokoyami Towa,Tokoyami Towa,hBP09-051,S,1,0,0,1280,Blue,Tokoyami Towa
 1898,hBP09,Tokoyami Towa,Tokoyami Towa,hBP09-052,U,0,0,0,50,Blue,Tokoyami Towa
@@ -1911,9 +1911,9 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1913,hBP09,Tokoyami Towa,Tokoyami Towa,hBP09-059,S,1,0,0,980,Blue,Tokoyami Towa
 1914,hBP09,Tokoyami Towa,Tokoyami Towa,hBP09-060,U,0,0,0,50,Blue,Tokoyami Towa
 1915,hBP09,Tokoyami Towa,Tokoyami Towa,hBP09-060,S,1,0,0,1280,Blue,Tokoyami Towa
-1916,hBP09,Tokoyami Towa,Tokoyami Towa,hBP09-061,R,1,0,0,50,Blue,Tokoyami Towa
+1916,hBP09,Tokoyami Towa,Tokoyami Towa,hBP09-061,R,1,0,0,120,Blue,Tokoyami Towa
 1917,hBP09,Tokoyami Towa,Tokoyami Towa,hBP09-061,SR,1,0,0,980,Blue,Tokoyami Towa
-1918,hBP09,Tokoyami Towa,Tokoyami Towa,hBP09-062,RR,1,0,0,180,Blue,Tokoyami Towa
+1918,hBP09,Tokoyami Towa,Tokoyami Towa,hBP09-062,RR,1,0,0,320,Blue,Tokoyami Towa
 1919,hBP09,Tokoyami Towa,Tokoyami Towa,hBP09-062,SR,1,0,0,580,Blue,Tokoyami Towa
 1920,hBP09,Tokoyami Towa,Tokoyami Towa,hBP09-062,UR,1,0,0,4980,Blue,Tokoyami Towa
 1921,hBP09,オーロ・クロニー,Ouro Kronii,hBP09-063,R,1,0,0,50,Purple,Ouro Kronii
@@ -1978,8 +1978,8 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 1980,hBP09,あずいろ BESTIE DAYS,AzuIro BESTIE DAYS,hBP09-091,S,1,0,0,280,Support,"Kazama Iroha, AZKi"
 1981,hBP09,雨の日ヴィヴィ,Rainy Day Vivi,hBP09-092,C,0,0,0,30,Support,Kikirara Vivi
 1982,hBP09,雨の日ヴィヴィ,Rainy Day Vivi,hBP09-092,S,1,0,0,320,Support,Kikirara Vivi
-1983,hBP09,応援するホロリス,Holoris Cheering You On,hBP09-093,C,0,0,0,80,Support,
-1984,hBP09,応援するホロリス,Holoris Cheering You On,hBP09-093,S,1,0,0,500,Support,
+1983,hBP09,応援するホロリス,Holoris Cheering You On,hBP09-093,C,0,0,0,120,Support,
+1984,hBP09,応援するホロリス,Holoris Cheering You On,hBP09-093,S,1,0,0,780,Support,
 1985,hBP09,大空警察,Oozora Police,hBP09-094,U,0,0,0,50,Support,"Oozora Subaru, Hakos Baelz"
 1986,hBP09,君に乾杯,Cheers to You,hBP09-095,C,0,0,0,30,Support,Yukihana Lamy
 1987,hBP09,君に乾杯,Cheers to You,hBP09-095,S,1,0,0,780,Support,Yukihana Lamy
@@ -2001,7 +2001,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 2003,hBP09,変な動き,Strange movement,hBP09-103,S,1,0,0,180,Support,Shirogane Noel
 2004,hBP09,ホロライブ体力王決定戦,hololive Stamina King Championship,hBP09-104,C,0,0,0,50,Support,Yukihana Lamy
 2005,hBP09,ホロライブ体力王決定戦,hololive Stamina King Championship,hBP09-104,S,1,0,0,180,Support,Yukihana Lamy
-2006,hBP09,BIG3,BIG3,hBP09-105,U,0,0,0,120,Support,"Yukihana Lamy, Oozora Subaru, Shirogane Noel"
+2006,hBP09,BIG3,BIG3,hBP09-105,U,0,0,0,80,Support,"Yukihana Lamy, Oozora Subaru, Shirogane Noel"
 2007,hBP09,BIG3,BIG3,hBP09-105,SR,1,0,0,1780,Support,"Yukihana Lamy, Oozora Subaru, Shirogane Noel"
 2008,hBP09,カエラが作ったホロシールド,The HoloShield created by Kaela,hBP09-106,C,0,0,0,30,Support,Kaela Kovalskia
 2009,hBP09,カエラが作ったホロシールド,The HoloShield created by Kaela,hBP09-106,S,1,0,0,420,Support,Kaela Kovalskia
@@ -2058,7 +2058,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 2060,hEB01,ときのそら,Tokino Sora,hEB01-007,U,0,0,0,30,Red,Tokino Sora
 2061,hEB01,ときのそら,Tokino Sora,hEB01-007,SR,1,0,0,220,Red,Tokino Sora
 2062,hEB01,ときのそら,Tokino Sora,hEB01-008,R,1,0,0,50,Red,Tokino Sora
-2063,hEB01,ときのそら,Tokino Sora,hEB01-008,SR,1,0,0,180,Red,Tokino Sora
+2063,hEB01,ときのそら,Tokino Sora,hEB01-008,SR,1,0,0,220,Red,Tokino Sora
 2064,hEB01,ときのそら,Tokino Sora,hEB01-009,R,1,0,0,50,Red,Tokino Sora
 2065,hEB01,ときのそら,Tokino Sora,hEB01-009,SR,1,0,0,220,Red,Tokino Sora
 2066,hEB01,ときのそら,Tokino Sora,hEB01-010,RR,1,0,0,80,Red,Tokino Sora
@@ -2161,7 +2161,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 2163,hEB01,ムーナ・ホシノヴァ,Moona Hoshinova,hBP01-090,SR,1,0,1,120,Blue,Moona Hoshinova
 2164,hEB01,オーロ・クロニー,Ouro Kronii,hBP01-094,U,0,0,1,80,Blue,Ouro Kronii
 2165,hEB01,オーロ・クロニー,Ouro Kronii,hBP01-094,SR,1,0,1,180,Blue,Ouro Kronii
-2166,hEB01,ふつうのパソコン,Normal PC,hBP01-104,C,0,0,1,500,Support,Tokino Sora
+2166,hEB01,ふつうのパソコン,Normal PC,hBP01-104,C,0,0,1,420,Support,Tokino Sora
 2167,hEB01,アンコール,Encore,hBP01-107,C,0,0,1,80,Support,
 2168,hEB01,あん肝,Ankimo,hBP01-118,C,0,0,1,80,Support,Tokino Sora
 2169,hEB01,白上フブキ,Shirakami Fubuki,hBP02-011,U,0,0,1,30,White,Shirakami Fubuki
@@ -2241,7 +2241,7 @@ card_id,set_code,name_jp,name_en,card_number,rarity,is_foil,is_signed,is_reprint
 2243,hEB01,ネリッサ・レイヴンクロフト,Nerissa Ravencroft,hBP05-060,SR,1,0,1,120,Purple,Nerissa Ravencroft
 2244,hEB01,フレンドリーパソコン,Friendly PC,hBP05-074,C,0,0,1,180,Support,"Mori Calliope, Takanashi Kiara"
 2245,hEB01,SorAZセレブレーション,SorAZ Celebration,hBP05-080,U,0,0,1,680,Support,"Tokino Sora, AZKi"
-2246,hEB01,SorAZセレブレーション,SorAZ Celebration,hBP05-080,SR,1,0,1,1280,Support,"Tokino Sora, AZKi"
+2246,hEB01,SorAZセレブレーション,SorAZ Celebration,hBP05-080,SR,1,0,1,1480,Support,"Tokino Sora, AZKi"
 2247,hEB01,白エール,White Cheer,hY01-001,S,1,0,1,120,White,
 2248,hEB01,白エール,White Cheer,hY01-014,SY,1,0,1,1280,White,IRyS
 2249,hEB01,緑エール,Green Cheer,hY02-001,S,1,0,1,120,Green,
